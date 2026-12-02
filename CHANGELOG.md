@@ -9,6 +9,9 @@ The version numbers are not used; the dates are the dates of the work in the
 - Tape: a save is not cut when the program polls the tape status in the same millisecond as it writes a byte.
 - DAA sets the sign and the carry as the 8080 does.
 - `make install-data`: the menu thumbnails go to `screenshots/`, the tapes are updated with the catalog.
+- Gamepad: an axis at its minimum right after the open is not a held stick (the menu moved up and left on its own).
+- DOOM85 fires with Enter too (the OK of the TV remote); SOLITER can be played with the TV remote; GALAXIA.A (a source text,
+  not runnable) is gone; all the MANIC versions show the picture of the family.
 
 ## 2026-11-06
 
