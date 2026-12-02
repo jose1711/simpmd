@@ -4,6 +4,12 @@ Changes since the original SDL 1 version (tag `sdl1-final`, the last upstream co
 The version numbers are not used; the dates are the dates of the work in the
 [pmd85console](https://github.com/jose1711/pmd85console) repository the code comes from.
 
+## 2026-12-02
+
+- Tape: a save is not cut when the program polls the tape status in the same millisecond as it writes a byte.
+- DAA sets the sign and the carry as the 8080 does.
+- `make install-data`: the menu thumbnails go to `screenshots/`, the tapes are updated with the catalog.
+
 ## 2026-11-06
 
 - Joystick: the 8255 at the ports `0x4C`/`0x4D` is read as a joystick (cursor keys + Space, or the gamepad D-pad/stick + A),
